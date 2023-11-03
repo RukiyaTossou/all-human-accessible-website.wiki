@@ -8,7 +8,7 @@
 Voor deze sprint ben ik met de zelfde user story verder gegaan. Ik ben wel helemaal opnieuw begonnen met het coderen. Ik ben opnieuw begonnen zodat ik de layout een beetje anders kan doen en ook omdat ik zelf niet tevreden ben met hoe mijn vorige website er uit ziet. Ik heb wel een aantal dingen behouden, maar ik heb vooral gekeken naar het contrast van de kleuren en hoe het toegankelijker kan worden voor de gebruiker. 
 
 ## Veranderingen
-De vorige keer had ik als feedback, dat de scrol bar moet verdwijnen en dat ik daar voor in de plaats pijltjes moet toevoegen. Ik heb de pijltjes groot met een rode achtergrond gemaakt zodat ze goed zicht baar zijn. Ook heb ik de kleuren aangepast zodat het contrast wat groter is.
+De vorige keer had ik als feedback, dat de scrol bar moet verdwijnen en dat ik daar voor in de plaats pijltjes moet toevoegen. Ik heb de pijltjes groot met een rode achtergrond gemaakt zodat ze goed zicht baar zijn. Ook heb ik de kleuren aangepast zodat het contrast wat groter is. Ook heb ik de titel van de boeken wat groter en dikgedrukt gemaakt gemaakt. Nu valt de titel gelijk op en is het makkelijker te lezen. 
 
 ## nieuwe user story 
 Ik heb er voor gekozen dat ik voor de volgende een nieuwe user story ga kiezen. Ik kan later nog een gesprek aan gaan om vragen te stellen en te laten zien wat ik als idee heb. 
