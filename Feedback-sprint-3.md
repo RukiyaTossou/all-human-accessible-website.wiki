@@ -7,7 +7,7 @@
 Voor deze sprint ben ik met de zelfde user story verder gegaan. Ik ben wel helemaal opnieuw begonnen met het coderen. Ik ben opnieuw begonnen zodat ik de layout een beetje anders kan doen en ook omdat ik zelf niet tevreden ben met hoe mijn vorige website er uitzat. Ik heb wel een aantal dingen behouden, maar vooral gekeken naar de kleuren contrast en hoe het toegankelijker kan worden voor de gebruiker. 
 
 ## Veranderingen
-De vorige keer had ik als feedback, dat de scrol bar moet verdwijnen en dat ik daar voor in de plaats pijltjes moet toevoegen.  
+De vorige keer had ik als feedback, dat de scrol bar moet verdwijnen en dat ik daar voor in de plaats pijltjes moet toevoegen. Ik heb de pijltjes groot met een rode achtergrond gemaakt zodat ze goed zicht baar zijn. 
 
 ## nieuwe user story 
 Ik heb er voor gekozen dat ik een nieuwe user story ga kiezen. Ik kan later nog een gesprek aan gaan om vragen te stellen en te laten zien wat ik als idee heb. 
