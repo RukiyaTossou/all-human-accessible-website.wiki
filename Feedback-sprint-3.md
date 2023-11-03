@@ -5,7 +5,7 @@
 ![image](https://github.com/RukiyaTossou/all-human-accessible-website/assets/114156045/0d902407-47bb-42d1-aee2-bcd11e828a14)
 
 
-Voor deze sprint ben ik met de zelfde user story verder gegaan. Ik ben wel helemaal opnieuw begonnen met het coderen. Ik ben opnieuw begonnen zodat ik de layout een beetje anders kan doen en ook omdat ik zelf niet tevreden ben met hoe mijn vorige website er uitzat. Ik heb wel een aantal dingen behouden, maar vooral gekeken naar de kleuren contrast en hoe het toegankelijker kan worden voor de gebruiker. 
+Voor deze sprint ben ik met de zelfde user story verder gegaan. Ik ben wel helemaal opnieuw begonnen met het coderen. Ik ben opnieuw begonnen zodat ik de layout een beetje anders kan doen en ook omdat ik zelf niet tevreden ben met hoe mijn vorige website er uit ziet. Ik heb wel een aantal dingen behouden, maar ik heb vooral gekeken naar het contrast van de kleuren en hoe het toegankelijker kan worden voor de gebruiker. 
 
 ## Veranderingen
 De vorige keer had ik als feedback, dat de scrol bar moet verdwijnen en dat ik daar voor in de plaats pijltjes moet toevoegen. Ik heb de pijltjes groot met een rode achtergrond gemaakt zodat ze goed zicht baar zijn. Ook heb ik de kleuren aangepast zodat het contrast wat groter is.
